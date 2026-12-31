@@ -1,0 +1,24 @@
+# Satyricon
+
+- **Autor:** Gajusz Petroniusz (tradycyjnie „Arbiter elegantiarum”) (I w. n.e. (zm. 66))
+- **Data powstania:** ok. 60 n.e.
+- **Gatunek:** Powieść / satyra menippejska
+- **Kultura:** Rzym
+- **Tytuł oryginalny:** Satyricon
+- **Zachowanie tekstu:** Zachowana częściowo: fragmenty ksiąg XIV–XVI wraz z epizodami
+
+## Treść
+
+Pikarejska wędrówka Enkolpiusza i towarzyszy po włoskich miastach: uczty Trymalchiona, kradzieże, parodie eposu i retoryki. Petroniusz miesza prozę z wierszem, realizm z parodią literatury.
+
+## Kontekst historyczny
+
+Tradycja łączy autora z Petroniuszem, dworzaninem Nerona opisanym przez Tacyta, zmuszonym do samobójstwa w 66 n.e. Tekst zachował się w rękopisie odkrytym szerzej dopiero w XVII w.
+
+## Dlaczego ważne
+
+Najstarsza zachowana powieść łacińska i jedyny większy zachowany fragment satyry menippejskiej. Źródło wiedzy o obyczaju Italii neronowej i wzorzec powieści łotrzykowskiej.
+
+## Wydania i przekłady
+
+Oryginał: Satyricon. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
