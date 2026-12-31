@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const works = await getCollection('works');
+  return works.map(entry => ({ params: { slug: entry.id }, props: { entry, works } }));
+}
+const { entry, works } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const base = import.meta.env.BASE_URL;
+const person = d.authorSlug ? (await getCollection('persons')).find(p => p.id === d.authorSlug) : undefined;
+const related = works.filter(w => w.id !== entry.id && ((d.authorSlug && w.data.authorSlug === d.authorSlug) || w.data.authorName === d.authorName))
+  .sort((a, b) => (a.data.yearApprox ?? 9999) - (b.data.yearApprox ?? 9999));
+const sorted = [...works].sort((a, b) => (a.data.yearApprox ?? 9999) - (b.data.yearApprox ?? 9999));
+const idx = sorted.findIndex(w => w.id === entry.id);
+const prev = sorted[idx - 1], next = sorted[idx + 1];
+---
+<Base title={d.title} description={`${d.title} — ${d.authorName}. Karta dzieła w kanonie Old World.`}>
+  <p><a href={`${base}dziela/`}>← Wszystkie dzieła</a></p>
+  <h1>{d.title}</h1>
+  <dl>
+    <dt>Autor</dt><dd>{person ? <a href={`${base}autorzy/${person.id}/`}>{d.authorName}</a> : d.authorName}</dd>
+    <dt>Tytuł oryginalny</dt><dd>{d.originalTitle}</dd>
+    <dt>Kultura / gatunek / typ</dt><dd>{d.culture === 'grecja' ? 'Grecja' : 'Rzym'} · {d.genre} · {d.type}</dd>
+    <dt>Data powstania</dt><dd>{d.yearLabel} ({d.datingCertainty})</dd>
+    <dt>Zachowanie tekstu</dt><dd>{d.preservation}</dd>
+  </dl>
+
+  <Content />
+
+  {d.editions.length > 0 && (
+    <>
+      <h2>Wydanie źródłowe (archive.org)</h2>
+      <ul>{d.editions.map(e => (
+        <li><a href={e.detailsUrl}>{e.title}</a>{e.year ? ` (${e.year})` : ''} — <a href={e.pdfUrl}>PDF{e.pdfMb ? ` (${e.pdfMb} MB)` : ''}</a> · {e.basis}</li>
+      ))}</ul>
+    </>
+  )}
+
+  <h2>Polskie wydanie (Biblioteka Narodowa)</h2>
+  {d.polishEditions.length > 0 ? (
+    <ul>{d.polishEditions.map(p => <li><em>{p.title}</em>, {p.publisher}{p.year ? `, ${p.year}` : ''}</li>)}</ul>
+  ) : <p>Brak zweryfikowanego polskiego wydania w katalogu BN dla tego tytułu.</p>}
+
+  {d.downloaded && (
+    <>
+      <h2>Z pobranego wydania</h2>
+      <p>Wydanie z domeny publicznej: <em>{d.downloaded.title}</em>{d.downloaded.year ? ` (${d.downloaded.year})` : ''}{d.downloaded.pages ? `, ${d.downloaded.pages} stron` : ''}. Plik PDF jest dostępny lokalnie w repozytorium roboczym, poza publikacją WWW.</p>
+      {d.downloaded.openingNote && <p><strong>Otwarcie dzieła (parafraza):</strong> {d.downloaded.openingNote}</p>}
+    </>
+  )}
+
+  {related.length > 0 && (
+    <>
+      <h2>Inne dzieła autora</h2>
+      <ul>{related.map(w => <li><a href={`${base}dziela/${w.id}/`}>{w.data.title}</a> ({w.data.yearLabel})</li>)}</ul>
+    </>
+  )}
+  <p>
+    {prev && <a href={`${base}dziela/${prev.id}/`}>← {prev.data.title}</a>}
+    {next && <a href={`${base}dziela/${next.id}/`}> {next.data.title} →</a>}
+  </p>
+</Base>

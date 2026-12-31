@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const persons = await getCollection('persons');
+  const works = await getCollection('works');
+  return persons.map(entry => ({ params: { slug: entry.id }, props: { entry, works } }));
+}
+const { entry, works } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const base = import.meta.env.BASE_URL;
+const mine = works.filter(w => w.data.authorSlug === entry.id)
+  .sort((a, b) => (a.data.yearApprox ?? 9999) - (b.data.yearApprox ?? 9999));
+---
+<Base title={d.name} description={`Biografia: ${d.name} (${d.years}), ${d.school}.`}>
+  <p><a href={`${base}autorzy/`}>← Wszyscy autorzy</a></p>
+  <h1>{d.name}</h1>
+  <dl>
+    <dt>Lata życia</dt><dd>{d.years}</dd>
+    <dt>Kultura / nurt</dt><dd>{d.culture === 'grecja' ? 'Grecja' : 'Rzym'} · {d.school}</dd>
+    <dt>Pewność biografii</dt><dd>{d.bioCertainty === 'tradycja' ? 'tradycja późna / anegdoty źródłowe' : 'oparta na źródłach'}</dd>
+    <dt>Główne dzieła</dt><dd>{d.mainWorks}</dd>
+  </dl>
+  <h2>Biografia</h2>
+  <Content />
+  <h2>Dzieła w bazie</h2>
+  {mine.length ? (
+    <ul>{mine.map(w => <li><a href={`${base}dziela/${w.id}/`}>{w.data.title}</a> ({w.data.yearLabel}) — {w.data.genre}</li>)}</ul>
+  ) : <p>Brak kart dzieł powiązanych z tą osobą w bazie.</p>}
+</Base>

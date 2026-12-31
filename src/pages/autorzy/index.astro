@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const persons = await getCollection('persons');
+const works = await getCollection('works');
+const base = import.meta.env.BASE_URL;
+const countFor = (slug: string) => works.filter(w => w.data.authorSlug === slug).length;
+---
+<Base title="Autorzy i filozofowie">
+  <h1>Autorzy i filozofowie</h1>
+  <p>Rejestr osób z literatury greckiej i rzymskiej — filozofowie i autorzy dzieł z kart, z biografią i pewności biografii.</p>
+  {(['grecja', 'rzym'] as const).map(culture => (
+    <>
+      <h2>{culture === 'grecja' ? 'Grecja' : 'Rzym'}</h2>
+      <div class="grid">
+        {persons.filter(p => p.data.culture === culture).map(p => (
+          <article class="card-item">
+            <span class={`badge ${p.data.bioCertainty}`}>{p.data.bioCertainty === 'tradycja' ? 'bio: tradycja' : 'bio: źródłowa'}</span>
+            <h3><a href={`${base}autorzy/${p.id}/`}>{p.data.name}</a></h3>
+            <p>{p.data.years} · {p.data.school}</p>
+            <p>{countFor(p.id)} dzieł(a) w bazie</p>
+          </article>
+        ))}
+      </div>
+    </>
+  ))}
+</Base>

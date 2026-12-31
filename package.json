@@ -1,0 +1,19 @@
+{
+  "name": "old-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "etl": "node scripts/etl.mjs",
+    "db": "node scripts/build-db.mjs",
+    "dev": "astro dev",
+    "build": "node scripts/build-db.mjs && astro build && pagefind --site dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.5.5"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
+  }
+}

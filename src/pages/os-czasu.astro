@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const works = (await getCollection('works')).filter(w => w.data.yearApprox != null)
+  .sort((a, b) => (a.data.yearApprox as number) - (b.data.yearApprox as number));
+const base = import.meta.env.BASE_URL;
+const min = Math.min(...works.map(w => w.data.yearApprox as number));
+const max = Math.max(...works.map(w => w.data.yearApprox as number));
+const pos = (y: number) => ((y - min) / (max - min)) * 100;
+const fmt = (y: number) => y < 0 ? `${-y} p.n.e.` : `${y} n.e.`;
+---
+<Base title="Oś czasu">
+  <h1>Oś czasu</h1>
+  <p>Dzieła według przybliżonego roku powstania (od {fmt(min)} do {fmt(max)}). Najedź na punkt, aby zobaczyć tytuł; lista chronologiczna jest poniżej.</p>
+  <div class="timeline" aria-hidden="true">
+    {works.map((w, i) => (
+      <a class="dot" style={`left:${pos(w.data.yearApprox as number)}%; top:${(i % 3) * 26 + 6}px; background:${w.data.culture === 'grecja' ? '#7a4a16' : '#33526b'}`}
+        href={`${base}dziela/${w.id}/`} title={`${w.data.title} (${w.data.yearLabel})`} />
+    ))}
+    <span class="axis-label" style="left:0">{fmt(min)}</span>
+    <span class="axis-label" style="right:0; left:auto">{fmt(max)}</span>
+  </div>
+  <table>
+    <thead><tr><th>Data (ok.)</th><th>Dzieło</th><th>Autor</th><th>Kultura</th></tr></thead>
+    <tbody>
+      {works.map(w => (
+        <tr>
+          <td>{w.data.yearLabel}</td>
+          <td><a href={`${base}dziela/${w.id}/`}>{w.data.title}</a></td>
+          <td>{w.data.authorName}</td>
+          <td>{w.data.culture === 'grecja' ? 'Grecja' : 'Rzym'}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <style>
+    .timeline { position: relative; height: 92px; border-bottom: 2px solid #8a6d3b; margin: 1.5rem 0 1rem; }
+    .dot { position: absolute; width: 11px; height: 11px; border-radius: 50%; transform: translateX(-50%); border: 1px solid #fff; }
+    .axis-label { position: absolute; bottom: -1.4rem; font-size: .8rem; color: #666; }
+  </style>
+</Base>

@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const works = (await getCollection('works')).sort((a, b) => (a.data.yearApprox ?? 9999) - (b.data.yearApprox ?? 9999));
+const base = import.meta.env.BASE_URL;
+const genres = [...new Set(works.map(w => w.data.genre))].sort();
+const yearLabel = (w: (typeof works)[number]) => w.data.yearApprox == null ? w.data.yearLabel : (w.data.yearApprox < 0 ? `${-w.data.yearApprox} p.n.e.` : `${w.data.yearApprox} n.e.`);
+---
+<Base title="Dzieła">
+  <h1>Dzieła</h1>
+  <div class="filters">
+    <label>Kultura
+      <select id="f-culture">
+        <option value="">Wszystkie</option><option value="grecja">Grecja</option><option value="rzym">Rzym</option>
+      </select>
+    </label>
+    <label>Typ
+      <select id="f-type">
+        <option value="">Wszystkie</option><option value="kanon">Kanon</option><option value="dodatek">Dodatek</option><option value="filozof">Filozof</option>
+      </select>
+    </label>
+    <label>Gatunek
+      <select id="f-genre"><option value="">Wszystkie</option>{genres.map(g => <option value={g}>{g}</option>)}</select>
+    </label>
+    <label>Szukaj tytułu/autora <input id="f-q" type="search" placeholder="np. Sofokles" /></label>
+  </div>
+  <p><span id="count">{works.length}</span> wyników</p>
+  <div class="grid" id="list">
+    {works.map(w => (
+      <article class="card-item" data-culture={w.data.culture} data-type={w.data.type} data-genre={w.data.genre}
+        data-search={`${w.data.title} ${w.data.authorName} ${w.data.originalTitle}`.toLowerCase()}>
+        <span class="badge">{w.data.culture === 'grecja' ? 'Grecja' : 'Rzym'}</span>
+        <span class="badge">{w.data.type}</span>
+        <h3><a href={`${base}dziela/${w.id}/`}>{w.data.title}</a></h3>
+        <p>{w.data.authorName} · {yearLabel(w)} · {w.data.genre}</p>
+      </article>
+    ))}
+  </div>
+  <script is:inline>
+    const $ = (id) => document.getElementById(id);
+    const params = new URLSearchParams(location.search);
+    for (const [id, key] of [['f-culture','culture'],['f-type','type'],['f-genre','genre']]) {
+      if (params.get(key)) $(id).value = params.get(key);
+    }
+    function apply() {
+      const c = $('f-culture').value, t = $('f-type').value, g = $('f-genre').value, q = $('f-q').value.toLowerCase();
+      let n = 0;
+      document.querySelectorAll('#list .card-item').forEach(el => {
+        const ok = (!c || el.dataset.culture === c) && (!t || el.dataset.type === t) && (!g || el.dataset.genre === g) && (!q || el.dataset.search.includes(q));
+        el.style.display = ok ? '' : 'none'; if (ok) n++;
+      });
+      $('count').textContent = n;
+    }
+    for (const id of ['f-culture','f-type','f-genre','f-q']) $(id).addEventListener('input', apply);
+    apply();
+  </script>
+</Base>

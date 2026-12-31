@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { existsSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+
+const works = await getCollection('works');
+const persons = await getCollection('persons');
+const base = import.meta.env.BASE_URL;
+
+let dbStats: { genre: string; n: number }[] = [];
+try {
+  const dbPath = new URL('../../data/oldworld.sqlite', import.meta.url).pathname;
+  if (existsSync(dbPath)) {
+    const db = new DatabaseSync(dbPath, { readOnly: true });
+    dbStats = db.prepare('SELECT genre, COUNT(*) AS n FROM works GROUP BY genre ORDER BY n DESC LIMIT 8').all() as { genre: string; n: number }[];
+    db.close();
+  }
+} catch { /* baza opcjonalna przy dev bez build-db */ }
+
+const byCulture = (c: string) => works.filter(w => w.data.culture === c).length;
+const genres = [...new Set(works.map(w => w.data.genre))].sort();
+const canon = works.filter(w => w.data.type === 'kanon');
+const enc = encodeURIComponent;
+---
+<Base title="Strona główna">
+  <h1>Najważniejsze dzieła starożytnej Grecji i Rzymu</h1>
+  <p>{canon.length} dzieł kanonu, {works.length} kart łącznie, {persons.length} autorów i filozofów z biografiami oraz przypisanymi wydaniami źródłowymi i polskimi. Wybierz kulturę, gatunek albo skorzystaj z <a href={`${base}szukaj/`}>wyszukiwarki</a>.</p>
+
+  <h2>Przeglądaj według kultury</h2>
+  <div class="grid">
+    <div class="card-item"><h3><a href={`${base}dziela/?culture=grecja`}>Grecja</a></h3><p>{byCulture('grecja')} dzieł</p></div>
+    <div class="card-item"><h3><a href={`${base}dziela/?culture=rzym`}>Rzym</a></h3><p>{byCulture('rzym')} dzieł</p></div>
+    <div class="card-item"><h3><a href={`${base}autorzy/`}>Autorzy i filozofowie</a></h3><p>{persons.length} biografii</p></div>
+    <div class="card-item"><h3><a href={`${base}os-czasu/`}>Oś czasu</a></h3><p>od Homera do późnego antyku</p></div>
+  </div>
+
+  <h2>Według gatunku</h2>
+  <p>{genres.map(g => <span class="badge"><a href={`${base}dziela/?genre=${enc(g)}`}>{g}</a></span>)}</p>
+  {dbStats.length > 0 && (
+    <>
+      <h3>Z bazy SQLite (przy budowaniu)</h3>
+      <table><thead><tr><th>Gatunek</th><th>Liczba dzieł</th></tr></thead>
+      <tbody>{dbStats.map(r => <tr><td>{r.genre}</td><td>{r.n}</td></tr>)}</tbody></table>
+    </>
+  )}
+</Base>
