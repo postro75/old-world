@@ -22,3 +22,9 @@ Fundament literatury europejskiej i kanonu epiki. Wzorzec eposu bohaterskiego or
 ## Wydania i przekłady
 
 Oryginał: Ἰλιάς (Ilias). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Iliad and Odyssey of Homer](https://archive.org/details/iliadodysseyofho01home), wydanie z 1791.
+- **PDF:** [iliadodysseyofho01home.pdf](https://archive.org/download/iliadodysseyofho01home/iliadodysseyofho01home.pdf) (41.5 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

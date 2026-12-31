@@ -12,6 +12,7 @@ Kryteria selekcji: wpływ na późniejszą kulturę, stan zachowania tekstu, ory
 - [Oś czasu kanonu](chronologia.md)
 - [Dodatek grecki](grecja/dodatek.md)
 - [Dodatek rzymski](rzym/dodatek.md)
+- [Źródła i PDF-y (archive.org)](zrodla/indeks-zrodel.md)
 
 ## Karty dzieł filozofów spoza kanonu
 

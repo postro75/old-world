@@ -22,3 +22,9 @@ Jedyna w pełni zachowana powieść łacińska o szczęśliwym zakończeniu reli
 ## Wydania i przekłady
 
 Oryginał: Metamorphoseon libri XI (Asinus aureus). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The golden ass : being the metamorphoses of Lucius Apuleius](https://archive.org/details/goldenassbeingme00apuliala), wydanie z 1922.
+- **PDF:** [goldenassbeingme00apuliala.pdf](https://archive.org/download/goldenassbeingme00apuliala/goldenassbeingme00apuliala.pdf) (28.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

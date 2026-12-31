@@ -22,3 +22,9 @@ Najbardziej wpływowy zbiór mitologii dla kultury europejskiej; średniowiecze,
 ## Wydania i przekłady
 
 Oryginał: Metamorphoseon libri. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Ovid's Metamorphoses](https://archive.org/details/ovidsmetamorphos00ovid), wydanie z 1826.
+- **PDF:** [ovidsmetamorphos00ovid.pdf](https://archive.org/download/ovidsmetamorphos00ovid/ovidsmetamorphos00ovid.pdf) (15.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

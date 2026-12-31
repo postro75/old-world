@@ -22,3 +22,9 @@ Najważniejsze starożytne źródło etnograficzne o Germanach. Odnaleziony w XV
 ## Wydania i przekłady
 
 Oryginał: De origine et situ Germanorum. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Tacitus, the Agricola and Germania](https://archive.org/details/tacitusagricolag00taciiala), wydanie z 1894.
+- **PDF:** [tacitusagricolag00taciiala.pdf](https://archive.org/download/tacitusagricolag00taciiala/tacitusagricolag00taciiala.pdf) (7.8 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

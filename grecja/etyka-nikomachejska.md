@@ -22,3 +22,9 @@ Najważniejszy systematyczny traktat etyki starożytnej. Podstawa etyki cnoty, p
 ## Wydania i przekłady
 
 Oryginał: Ἠθικὰ Νικομάχεια (Ethika Nikomacheia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Nicomachean ethics of Aristotle](https://archive.org/details/petersethics00arisrich), wydanie z 1886.
+- **PDF:** [petersethics00arisrich.pdf](https://archive.org/download/petersethics00arisrich/petersethics00arisrich.pdf) (19.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

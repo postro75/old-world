@@ -22,3 +22,9 @@ Klasyk rzymskiej myśli republikańskiej i główny przekaz Cycerona o ustroju m
 ## Wydania i przekłady
 
 Oryginał: De re publica. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [De re publica, De legibus](https://archive.org/details/derepublicadeleg0000cice), wydanie z 1928.
+- **PDF:** [derepublicadeleg0000cice.pdf](https://archive.org/download/derepublicadeleg0000cice/derepublicadeleg0000cice.pdf) (18.8 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

@@ -22,3 +22,9 @@ Największa poetka starożytności i wzorzec liryki osobistej: pierwszy w tradyc
 ## Wydania i przekłady
 
 Oryginał: tytuł umowny zbioru fragmentów (po gr. fragm. tyczące się Safony). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The poems of Sappho; an interpretative rendition into English](https://archive.org/details/poemsofsapphoint00oharrich), wydanie z 1910.
+- **PDF:** [poemsofsapphoint00oharrich.pdf](https://archive.org/download/poemsofsapphoint00oharrich/poemsofsapphoint00oharrich.pdf) (2.9 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

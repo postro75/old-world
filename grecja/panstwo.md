@@ -22,3 +22,9 @@ Najwpływowszy tekst filozofii politycznej Zachodu. Wprowadził do tradycji aleg
 ## Wydania i przekłady
 
 Oryginał: Πολιτεία (Politeia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Republic of Plato](https://archive.org/details/a604578400platuoft), wydanie z 1888.
+- **PDF:** [a604578400platuoft.pdf](https://archive.org/download/a604578400platuoft/a604578400platuoft.pdf) (38.3 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

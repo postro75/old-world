@@ -22,3 +22,9 @@ Najpełniejszy zachowany zbiór korespondencji starożytnej i nieocenione źród
 ## Wydania i przekłady
 
 Oryginał: Epistulae (ad familiares, ad Atticum, ad Quintum fratrem, ad Brutum). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Letters to Atticus, with an English translation by E.O. Winstedt](https://archive.org/details/letterstoatticus01ciceuoft), wydanie z 1912.
+- **PDF:** [letterstoatticus01ciceuoft.pdf](https://archive.org/download/letterstoatticus01ciceuoft/letterstoatticus01ciceuoft.pdf) (21.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

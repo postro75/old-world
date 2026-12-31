@@ -22,3 +22,9 @@ Najkompletniejszy zachowany traktat retoryki starożytnej. Przez renesans był p
 ## Wydania i przekłady
 
 Oryginał: Institutio oratoria. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Institutio oratoria of Quintilian](https://archive.org/details/institutioorator00quin), wydanie z 1920.
+- **PDF:** [institutioorator00quin.pdf](https://archive.org/download/institutioorator00quin/institutioorator00quin.pdf) (25.9 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

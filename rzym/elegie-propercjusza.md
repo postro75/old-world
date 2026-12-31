@@ -22,3 +22,9 @@ Jeden z trzech klasyków elegii rzymskiej obok Katullusa i Tibullusa. Wzorzec el
 ## Wydania i przekłady
 
 Oryginał: Elegiae. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The elegies of Propertius, with notes](https://archive.org/details/elegiesofpropert00propiala), wydanie z 1895.
+- **PDF:** [elegiesofpropert00propiala.pdf](https://archive.org/download/elegiesofpropert00propiala/elegiesofpropert00propiala.pdf) (11.4 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

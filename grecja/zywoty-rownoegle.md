@@ -22,3 +22,9 @@ Najważniejsze zachowane dzieło biografistyki antycznej i główne źródło do
 ## Wydania i przekłady
 
 Oryginał: Βίοι παράλληλοι (Bioi paralleloi). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Plutarch's Lives](https://archive.org/details/plutarchslives01plut2), wydanie z 1914.
+- **PDF:** [plutarchslives01plut2.pdf](https://archive.org/download/plutarchslives01plut2/plutarchslives01plut2.pdf) (27.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

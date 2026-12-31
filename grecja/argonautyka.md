@@ -22,3 +22,9 @@ Jedyny zachowany w całości epos hellenistyczny i pomnik poezji uczonej. Wzorze
 ## Wydania i przekłady
 
 Oryginał: Ἀργοναυτικά (Argonautika). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Argonautica](https://archive.org/details/argonautica00apoluoft), wydanie z 1912.
+- **PDF:** [argonautica00apoluoft.pdf](https://archive.org/download/argonautica00apoluoft/argonautica00apoluoft.pdf) (19.3 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

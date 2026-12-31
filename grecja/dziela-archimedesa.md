@@ -22,3 +22,9 @@ Największy matematyk starożytności rzeczywiście, nie tylko z tytułu. Jego m
 ## Wydania i przekłady
 
 Oryginał: tytuł umowny korpusu (Ἀρχιμήδης, Opera). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The works of Archimedes](https://archive.org/details/worksofarchimede00arch), wydanie z 1897.
+- **PDF:** [worksofarchimede00arch.pdf](https://archive.org/download/worksofarchimede00arch/worksofarchimede00arch.pdf) (25.0 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

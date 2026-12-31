@@ -22,3 +22,9 @@ Najważniejszy zbiór listów literackich Rzymu cesarskiego i kluczowe źródło
 ## Wydania i przekłady
 
 Oryginał: Epistulae. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Letters. With an English translation by William Melmoth, rev. by W.M.L. Hutchinson](https://archive.org/details/letterswithengli02plinuoft), wydanie z 1915.
+- **PDF:** [letterswithengli02plinuoft.pdf](https://archive.org/download/letterswithengli02plinuoft/letterswithengli02plinuoft.pdf) (16.9 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

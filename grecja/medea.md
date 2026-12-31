@@ -22,3 +22,9 @@ Najsłynniejsza tragedia Eurypidesa i najwcześniej w pełni zachowany portret k
 ## Wydania i przekłady
 
 Oryginał: Μήδεια (Medeia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Medea](https://archive.org/details/medea00euri), wydanie z 1910.
+- **PDF:** [medea00euri.pdf](https://archive.org/download/medea00euri/medea00euri.pdf) (4.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

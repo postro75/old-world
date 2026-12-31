@@ -22,3 +22,8 @@ Jedyny w pełni zachowany przykład komedii nowej, gatunku dominującego w póź
 ## Wydania i przekłady
 
 Oryginał: Δύσκολος (Dyskolos). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **archive.org:** [wyszukiwanie „Menander Dyskolos”](https://archive.org/advancedsearch.php?q=title%3A%28Dyskolos%29+AND+creator%3A%28Menander%29+AND+mediatype%3Atexts+AND+year%3A%5B1000+TO+1929%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=date&rows=8&sort%5B%5D=downloads+desc&output=json) — brak zweryfikowanego wydania PDF sprzed 1930 r. w tym przeszukaniu.
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

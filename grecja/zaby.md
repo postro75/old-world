@@ -22,3 +22,9 @@ Arcydzieło komedii politycznej i literackiej. Najlepsze zachowane świadectwo k
 ## Wydania i przekłady
 
 Oryginał: Βάτραχοι (Batrachoi). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The frogs of Aristophanes](https://archive.org/details/frogs00ofaristophaarisrich), wydanie z 1912.
+- **PDF:** [frogs00ofaristophaarisrich.pdf](https://archive.org/download/frogs00ofaristophaarisrich/frogs00ofaristophaarisrich.pdf) (6.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

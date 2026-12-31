@@ -22,3 +22,9 @@ Najważniejsze zachowane świadectwo stoicyzmu praktycznego i główne źródło
 ## Wydania i przekłady
 
 Oryginał: Διατριβαί (Diatribai), zapisane przez Arriana. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Discourses of Epictetus](https://archive.org/details/discrsepictetus00epiciala), wydanie z 1900.
+- **PDF:** [discrsepictetus00epiciala.pdf](https://archive.org/download/discrsepictetus00epiciala/discrsepictetus00epiciala.pdf) (36.5 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

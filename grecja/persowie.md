@@ -22,3 +22,9 @@ Najstarsza zachowana tragedia grecka. Dowód, że teatr może opowiadać o nieda
 ## Wydania i przekłady
 
 Oryginał: Πέρσαι (Persai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Persians. Translated from a rev. text by C.E.S. Headlam](https://archive.org/details/persianstranslat00aescuoft), wydanie z 1909.
+- **PDF:** [persianstranslat00aescuoft.pdf](https://archive.org/download/persianstranslat00aescuoft/persianstranslat00aescuoft.pdf) (2.7 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

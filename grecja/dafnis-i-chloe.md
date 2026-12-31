@@ -22,3 +22,9 @@ Jedyny w pełni zachowany antyczny romans pasterski i arcydzieło powieści grec
 ## Wydania i przekłady
 
 Oryginał: Δάφνις καὶ Χλόη (Daphnis kai Chloe). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Daphnis & Chloe. With the English translation of George Thornley, rev. and augm. by J.M. Edmonds. The love romances of Parthenius and other fragments. With an English translation by S. Gaselee](https://archive.org/details/daphnischloewith00longuoft), wydanie z 1916.
+- **PDF:** [daphnischloewith00longuoft.pdf](https://archive.org/download/daphnischloewith00longuoft/daphnischloewith00longuoft.pdf) (16.9 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

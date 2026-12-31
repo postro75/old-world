@@ -22,3 +22,9 @@ Najpełniejsze źródło greckiej teologii archaicznej i podstawa wiedzy o mitol
 ## Wydania i przekłady
 
 Oryginał: Θεογονία (Theogonia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Hesiod, the Homeric hymns, and Homerica; with an English translation by Hugh G. Evelyn-White](https://archive.org/details/hesiodhomerichym00hesi_0), wydanie z 1914.
+- **PDF:** [hesiodhomerichym00hesi_0.pdf](https://archive.org/download/hesiodhomerichym00hesi_0/hesiodhomerichym00hesi_0.pdf) (40.4 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

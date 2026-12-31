@@ -22,3 +22,9 @@ Kanoniczy podręcznik astronomii na ponad tysiąc lat, do Kopernika. Najpełniej
 ## Wydania i przekłady
 
 Oryginał: Ἡ μεγάλη σύνταξις (He megale syntaxis), łac. Almagest. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Ptolemy's catalogue of stars: a revision of the Almagest](https://archive.org/details/cu31924012300491), wydanie z 1915.
+- **PDF:** [cu31924012300491.pdf](https://archive.org/download/cu31924012300491/cu31924012300491.pdf) (8.0 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

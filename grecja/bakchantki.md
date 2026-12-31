@@ -22,3 +22,9 @@ Najbardziej zagadkowa tragedia Eurypidesa i klasyczne studium irracjonalności: 
 ## Wydania i przekłady
 
 Oryginał: Βάκχαι (Bacchai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Bacchae of Euripides](https://archive.org/details/bacchaeofeuripid05euri), wydanie z 1920.
+- **PDF:** [bacchaeofeuripid05euri.pdf](https://archive.org/download/bacchaeofeuripid05euri/bacchaeofeuripid05euri.pdf) (4.7 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

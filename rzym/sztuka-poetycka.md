@@ -22,3 +22,9 @@ Najważniejszy rzymski traktat o poezji obok Poetyki Arystotelesa i główne źr
 ## Wydania i przekłady
 
 Oryginał: Ars poetica (Epistula ad Pisones). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Art of Poetry: the poetical treatises of Horace, Vida, and Boileau](https://archive.org/details/artpoetrypoetic00soamgoog), wydanie z 1892.
+- **PDF:** [artpoetrypoetic00soamgoog.pdf](https://archive.org/download/artpoetrypoetic00soamgoog/artpoetrypoetic00soamgoog.pdf) (6.0 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

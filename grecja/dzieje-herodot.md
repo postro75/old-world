@@ -22,3 +22,9 @@ Ojciec historii w sensie dosłownym: pierwszy zachowany wielki utwór historiogr
 ## Wydania i przekłady
 
 Oryginał: Ἱστορίαι (Historiai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The histories of Herodotus](https://archive.org/details/historiesofherod00hero), wydanie z 1904.
+- **PDF:** [historiesofherod00hero.pdf](https://archive.org/download/historiesofherod00hero/historiesofherod00hero.pdf) (58.8 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

@@ -22,3 +22,9 @@ Najważniejszy antyczny traktat retoryki obok Kwintyliana. Wzorzec kształcenia 
 ## Wydania i przekłady
 
 Oryginał: De oratore. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Cicero on oratory and orators](https://archive.org/details/ciceroonoratorya00ciceuoft), wydanie z 1875.
+- **PDF:** [ciceroonoratorya00ciceuoft.pdf](https://archive.org/download/ciceroonoratorya00ciceuoft/ciceroonoratorya00ciceuoft.pdf) (30.4 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

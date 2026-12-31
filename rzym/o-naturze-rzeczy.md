@@ -22,3 +22,9 @@ Najważniejszy zachowany traktat epikureizmu i jedno z najwcześniejszych dzieł
 ## Wydania i przekłady
 
 Oryginał: De rerum natura. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Lucretius On the nature of things](https://archive.org/details/lucretiusonnatu00lucr), wydanie z 1872.
+- **PDF:** [lucretiusonnatu00lucr.pdf](https://archive.org/download/lucretiusonnatu00lucr/lucretiusonnatu00lucr.pdf) (15.6 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

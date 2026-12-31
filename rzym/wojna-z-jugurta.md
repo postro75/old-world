@@ -22,3 +22,9 @@ Klasyk historiografii rzymskiej moralizującej i jedno z głównych źródeł o 
 ## Wydania i przekłady
 
 Oryginał: Bellum Jugurthinum. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Sallust's Jugurthine war and Conspiracy of Catiline, with an English commentary, and geographical and historical indexes](https://archive.org/details/sallustsjugurth01anthgoog), wydanie z 1836.
+- **PDF:** [sallustsjugurth01anthgoog.pdf](https://archive.org/download/sallustsjugurth01anthgoog/sallustsjugurth01anthgoog.pdf) (15.4 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

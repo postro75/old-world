@@ -22,3 +22,9 @@ Najważniejszy epos rzymski i przez dwa tysiąclecia wzorzec epiki heroicznej Eu
 ## Wydania i przekłady
 
 Oryginał: Aeneis. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Virgil's Æneid, books I-VI; the original text with a literal interlinear translation](https://archive.org/details/virgilsneidboo00virg), wydanie z 1917.
+- **PDF:** [virgilsneidboo00virg.pdf](https://archive.org/download/virgilsneidboo00virg/virgilsneidboo00virg.pdf) (17.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

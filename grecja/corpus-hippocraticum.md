@@ -22,3 +22,9 @@ Fundament medycyny zachodniej. Wprowadził obserwację kliniczną, rokowanie i e
 ## Wydania i przekłady
 
 Oryginał: Ἱπποκράτεια (Hippokrateia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The genuine works of Hippocrates ; translated from the Greek with a preliminary discourse and annotations](https://archive.org/details/genuineworksofhi00tran), wydanie z 1886.
+- **PDF:** [genuineworksofhi00tran.pdf](https://archive.org/download/genuineworksofhi00tran/genuineworksofhi00tran.pdf) (35.0 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

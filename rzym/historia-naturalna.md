@@ -22,3 +22,9 @@ Największa zachowana encyklopedia starożytności i podstawowe źródło wiedzy
 ## Wydania i przekłady
 
 Oryginał: Naturalis historia. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Pliny's Natural history. In thirty-seven books](https://archive.org/details/plinysnaturalhis00plinrich), wydanie z 1847.
+- **PDF:** [plinysnaturalhis00plinrich.pdf](https://archive.org/download/plinysnaturalhis00plinrich/plinysnaturalhis00plinrich.pdf) (65.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

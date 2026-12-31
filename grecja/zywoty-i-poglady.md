@@ -22,3 +22,9 @@ Główne zachowane źródło do życia i poglądów większości starożytnych f
 ## Wydania i przekłady
 
 Oryginał: Βίοι καὶ γνῶμαι τῶν ἐν φιλοσοφίᾳ εὐδοκιμησάντων. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Lives of eminent philosophers](https://archive.org/details/livesofeminentph02dioguoft), wydanie z 1925.
+- **PDF:** [livesofeminentph02dioguoft.pdf](https://archive.org/download/livesofeminentph02dioguoft/livesofeminentph02dioguoft.pdf) (32.6 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

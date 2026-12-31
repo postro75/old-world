@@ -22,3 +22,9 @@ Główne zachowane źródło biograficzne o cesarzach rzymskich i wraz z Tacytem
 ## Wydania i przekłady
 
 Oryginał: De vita Caesarum. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The lives of the twelve Caesars](https://archive.org/details/livesoftwelvecae0000suet_o9f1), wydanie z 1909.
+- **PDF:** [livesoftwelvecae0000suet_o9f1.pdf](https://archive.org/download/livesoftwelvecae0000suet_o9f1/livesoftwelvecae0000suet_o9f1.pdf) (30.4 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

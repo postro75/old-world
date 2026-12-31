@@ -22,3 +22,9 @@ Najważniejszy zbiór liryki rzymskiej i wzorzec ody europejskiej. Horacjańskie
 ## Wydania i przekłady
 
 Oryginał: Carmina (Odes). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Horace's odes](https://archive.org/details/cu31924026490684), wydanie z 1880.
+- **PDF:** [cu31924026490684.pdf](https://archive.org/download/cu31924026490684/cu31924026490684.pdf) (5.3 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

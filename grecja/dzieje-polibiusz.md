@@ -22,3 +22,9 @@ Najważniejszy historyk hellenistyczny i teoretyk ustroju mieszanego; jego refle
 ## Wydania i przekłady
 
 Oryginał: Ἱστορίαι (Historiai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The histories of Polybius. Translated from the text of F. Hultsch by Evelyn S. Shuckburgh](https://archive.org/details/historiesofpolyb02polyuoft), wydanie z 1889.
+- **PDF:** [historiesofpolyb02polyuoft.pdf](https://archive.org/download/historiesofpolyb02polyuoft/historiesofpolyb02polyuoft.pdf) (36.6 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

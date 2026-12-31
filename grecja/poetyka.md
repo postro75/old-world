@@ -22,3 +22,9 @@ Podstawa europejskiej teorii dramatu i narracji. Pojęcia z Poetyki — katharsi
 ## Wydania i przekłady
 
 Oryginał: Περὶ ποιητικῆς (Peri poietikes). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Aristotle's poetics : literally translated, with explanatory notes and an analysis](https://archive.org/details/aristotlespoetic00arisiala), wydanie z 1819.
+- **PDF:** [aristotlespoetic00arisiala.pdf](https://archive.org/download/aristotlespoetic00arisiala/aristotlespoetic00arisiala.pdf) (4.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

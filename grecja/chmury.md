@@ -22,3 +22,9 @@ Najważniejsze zachowane świadectwo komedii staroattyckiej o tematyce współcz
 ## Wydania i przekłady
 
 Oryginał: Νεφέλαι (Nephelai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Aristophanes Clouds](https://archive.org/details/cloudsaristophan00aris), wydanie z 1915.
+- **PDF:** [cloudsaristophan00aris.pdf](https://archive.org/download/cloudsaristophan00aris/cloudsaristophan00aris.pdf) (15.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

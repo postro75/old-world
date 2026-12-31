@@ -22,3 +22,9 @@ Wzorzec historii analitycznej i krytycznej: pierwsza próba wyjaśniania polityk
 ## Wydania i przekłady
 
 Oryginał: Ξυγγραφὴ περὶ τοῦ πολέμου (Thukydidou historia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [History of the Peloponnesian war](https://archive.org/details/historyofpelopon04thucuoft), wydanie z 1920.
+- **PDF:** [historyofpelopon04thucuoft.pdf](https://archive.org/download/historyofpelopon04thucuoft/historyofpelopon04thucuoft.pdf) (20.7 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

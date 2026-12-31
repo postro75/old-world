@@ -22,3 +22,9 @@ Najsłynniejszy rzymski pamiętnik wojenny i klasyk łaciny szkolnej. Główne �
 ## Wydania i przekłady
 
 Oryginał: De bello Gallico. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Caesar's Commentaries on the Gallic war : literally translated, with explanatory notes](https://archive.org/details/caesarscommentar00caes), wydanie z 1910.
+- **PDF:** [caesarscommentar00caes.pdf](https://archive.org/download/caesarscommentar00caes/caesarscommentar00caes.pdf) (14.0 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

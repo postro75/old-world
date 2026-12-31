@@ -22,3 +22,9 @@ Największy mówca starożytności według tradycji antycznej. Wzorzec wymowy po
 ## Wydania i przekłady
 
 Oryginał: tytuł umowny korpusu (Δημοσθένης, Orationes). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Select private orations, with notes by F.A. Paley and J.E. Sandys](https://archive.org/details/selectprivateor01demogoog), wydanie z 1875.
+- **PDF:** [selectprivateor01demogoog_text.pdf](https://archive.org/download/selectprivateor01demogoog/selectprivateor01demogoog_text.pdf) (26.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

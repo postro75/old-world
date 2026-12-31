@@ -22,3 +22,9 @@ Najlepszy zachowany starożytny pamiętnik wojenny i klasyk literatury o odwroci
 ## Wydania i przekłady
 
 Oryginał: Ἀνάβασις (Anabasis). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Anabasis of Xenophon : with an interlinear translation, for the use of schools and private learners, on the Hamiltonian system](https://archive.org/details/anabasisofxenoph00xenoiala), wydanie z 1859.
+- **PDF:** [anabasisofxenoph00xenoiala.pdf](https://archive.org/download/anabasisofxenoph00xenoiala/anabasisofxenoph00xenoiala.pdf) (27.7 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

@@ -22,3 +22,9 @@ Główne zachowane źródło do archaicznego Rzymu oraz do rzymskich instytucji.
 ## Wydania i przekłady
 
 Oryginał: Ῥωμαϊκὴ ἀρχαιολογία (Romaike archaiologia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Roman antiquities of Dionysius Halicarnassensis](https://archive.org/details/romanantiquities01dion), wydanie z 1758.
+- **PDF:** [romanantiquities01dion.pdf](https://archive.org/download/romanantiquities01dion/romanantiquities01dion.pdf) (29.7 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

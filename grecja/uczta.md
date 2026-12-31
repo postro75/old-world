@@ -22,3 +22,9 @@ Najsłynniejszy traktat o miłości w tradycji europejskiej. Wprowadził do kult
 ## Wydania i przekłady
 
 Oryginał: Συμπόσιον (Symposion). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Symposium of Plato](https://archive.org/details/cu31924073426151), wydanie z 1909.
+- **PDF:** [cu31924073426151.pdf](https://archive.org/download/cu31924073426151/cu31924073426151.pdf) (13.2 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

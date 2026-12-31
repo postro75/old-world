@@ -22,3 +22,9 @@ Główne zachowane źródło do dziejów republiki rzymskiej i wzorzec narracji 
 ## Wydania i przekłady
 
 Oryginał: Ab urbe condita. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [Livy's History of Rome](https://archive.org/details/cu31924028290066), wydanie z 1892.
+- **PDF:** [cu31924028290066.pdf](https://archive.org/download/cu31924028290066/cu31924028290066.pdf) (21.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

@@ -22,3 +22,9 @@ Najpełniejsze zachowane źródło antycznej geografii opisowej. Niezastąpione 
 ## Wydania i przekłady
 
 Oryginał: Γεωγραφικά (Geographika). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The geography of Strabo. With an English translation by Horace Leonard Jones. Based in part upon the unfinished version of John Robert Sitlington Sterrett](https://archive.org/details/geographyofstrab01strauoft), wydanie z 1917.
+- **PDF:** [geographyofstrab01strauoft.pdf](https://archive.org/download/geographyofstrab01strauoft/geographyofstrab01strauoft.pdf) (35.1 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).

@@ -22,3 +22,9 @@ Najpopularniejsza zachowana komedia Plauta i wzorzec komedii charakterów oparty
 ## Wydania i przekłady
 
 Oryginał: Miles gloriosus. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
+
+## Źródła online
+
+- **Wydanie (archive.org, domena publiczna):** [The Miles gloriosus of T. Maccius Plautus](https://archive.org/details/milesgloriosusof00plaurich), wydanie z 1881.
+- **PDF:** [milesgloriosusof00plaurich.pdf](https://archive.org/download/milesgloriosusof00plaurich/milesgloriosusof00plaurich.pdf) (15.6 MB).
+- **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
