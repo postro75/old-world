@@ -22,9 +22,15 @@ Najbardziej zagadkowa tragedia Eurypidesa i klasyczne studium irracjonalności: 
 ## Wydania i przekłady
 
 Oryginał: Βάκχαι (Bacchai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Tragedie. T. 4, Bakchantki ; Ifigenia w Aulidzie ; Cyklop ; Rhesos*, Prószyński i S-ka Prószyński i S-ka, 2007.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Bacchae of Euripides](https://archive.org/details/bacchaeofeuripid05euri), wydanie z 1920.
 - **PDF:** [bacchaeofeuripid05euri.pdf](https://archive.org/download/bacchaeofeuripid05euri/bacchaeofeuripid05euri.pdf) (4.7 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **The Bacchae of Euripides** (1920), 104 stron, plik lokalny `zrodla/pdf/bakchantki.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Sam Dionizos zapowiada przybycie do Teb, by wprowadzić swój orgiastyczny kult i ukarać dom Penteusa, który go odrzucił.

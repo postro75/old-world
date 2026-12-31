@@ -22,7 +22,7 @@ Najbardziej wpływowy zbiór mitologii dla kultury europejskiej; średniowiecze,
 ## Wydania i przekłady
 
 Oryginał: Metamorphoseon libri. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Metamorfozy" I 5-363*, , 2011.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Ovid's Metamorphoses](https://archive.org/details/ovidsmetamorphos00ovid), wydanie z 1826.

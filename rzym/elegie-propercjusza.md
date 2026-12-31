@@ -22,7 +22,7 @@ Jeden z trzech klasyków elegii rzymskiej obok Katullusa i Tibullusa. Wzorzec el
 ## Wydania i przekłady
 
 Oryginał: Elegiae. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Q. Waleryusza Katulla Weroneńczyka Poezye*, Schletter, 1839.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The elegies of Propertius, with notes](https://archive.org/details/elegiesofpropert00propiala), wydanie z 1895.

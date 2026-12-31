@@ -22,7 +22,7 @@ Najważniejszy historyk hellenistyczny i teoretyk ustroju mieszanego; jego refle
 ## Wydania i przekłady
 
 Oryginał: Ἱστορίαι (Historiai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Dzieje. T. 1*, Ossolineum De Agostini Polska Zakład Narodowy im. Ossolińskich. Wydawn, 2005.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The histories of Polybius. Translated from the text of F. Hultsch by Evelyn S. Shuckburgh](https://archive.org/details/historiesofpolyb02polyuoft), wydanie z 1889.

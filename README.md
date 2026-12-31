@@ -13,12 +13,29 @@ Kryteria selekcji: wpływ na późniejszą kulturę, stan zachowania tekstu, ory
 - [Dodatek grecki](grecja/dodatek.md)
 - [Dodatek rzymski](rzym/dodatek.md)
 - [Źródła i PDF-y (archive.org)](zrodla/indeks-zrodel.md)
+- [Polskie wydania wg Biblioteki Narodowej (CSV)](zrodla/polskie-wydania.csv)
 
 ## Karty dzieł filozofów spoza kanonu
 
 - [Listy](karty-filozofow/epikur-listy.md) — Epikur z Samos (Grecja)
 - [Szkice pirrońskie](karty-filozofow/szkice-pirronskie.md) — Sekstus Empiryk (Grecja)
 - [Wykłady (Rozprawy)](karty-filozofow/wyklady-musoniusza.md) — Gajusz Musonius Rufus (Rzym)
+
+
+## Karty dzieł z dodatków i filozofów
+
+- [Roczniki](dodatek-karty/enniusz-roczniki.md) — Kwintus Enniusz (Rzym)
+- [Satyry](dodatek-karty/lukiliusz-satyry.md) — Gajusz Lukiliusz (Rzym)
+- [O rolnictwie](dodatek-karty/warron-o-rolnictwie.md) — Marek Terencjusz Warron (Rzym)
+- [Żywoty wybitnych dowódców](dodatek-karty/nepos-zywoty.md) — Korneliusz Nepos (Rzym)
+- [Tehaida](dodatek-karty/statius-tebaida.md) — Publiusz Papiniusz Statiusz (Rzym)
+- [Dzieje](dodatek-karty/ammianus-dzieje.md) — Ammianus Marcellinus (Rzym)
+- [Fragmenty](dodatek-karty/archilochos-fragmenty.md) — Archilochos z Paros (Grecja)
+- [Hymny](dodatek-karty/kallimach-hymny.md) — Kallimach z Cyreny (Grecja)
+- [Fragmenty](dodatek-karty/heraklit-fragmenty.md) — Heraklit z Efezu (Grecja)
+- [Charaktery](dodatek-karty/teofrast-charaktery.md) — Teofrast (Grecja)
+- [Enneady](dodatek-karty/plotyn-enneady.md) — Plotyn (Grecja)
+- [Wyznania](dodatek-karty/augustyn-wyznania.md) — Aureliusz Augustyn z Hippony (Rzym)
 
 ## Grecja — kanon
 

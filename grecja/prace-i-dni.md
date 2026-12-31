@@ -22,7 +22,7 @@ Najstarszy zachowany grecki poemat dydaktyczny i jedno z najwcześniejszych świ
 ## Wydania i przekłady
 
 Oryginał: Ἔργα καὶ Ἡμέραι (Erga kai hemerai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Prace i dni*, Wydawnictwo Naukowe Uniwersytetu Mikołaja Kopernika Wydawnictwo Naukow, 2026.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Homer's Batrachomyomachia : hymns and epigrams. Hesiod's Works and days. Musaeus' Hero and Leander. Juvenal's Fifth satire. With introd. and notes by Richard Hooper. 2d ed. to which is added a glossarial index to the whole of the works of Chapman's classical translations](https://archive.org/details/homersbatrachomy00chapuoft), wydanie z 1888.

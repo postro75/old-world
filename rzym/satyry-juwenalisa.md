@@ -22,7 +22,7 @@ Najważniejszy satyryk rzymski po Horacym i klasyk satyry społecznej. Jego fraz
 ## Wydania i przekłady
 
 Oryginał: Saturae. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *[Satyry]*, , 1869.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Thirteen satires of Juvenal](https://archive.org/details/thirteensatires02mayogoog), wydanie z 1900.

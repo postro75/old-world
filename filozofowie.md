@@ -40,7 +40,7 @@ Lista obejmuje autorów, których pisma należą do historii filozofii, niezale�
 
 - **Lata życia:** ok. 535–ok. 475 p.n.e.
 - **Szkoła / nurt:** Szkoła efeska
-- **Główne dzieła:** ok. 130 fragmentów aforystycznych z jednego dzieła
+- **Główne dzieła:** ok. 130 fragmentów aforystycznych z jednego dzieła — [karta](dodatek-karty/heraklit-fragmenty.md)
 
 **Bio:** Arystokrata z Efezu, zwany „płaczącym” i „ciemnym” z powodu stylu; świat widział jako wieczny ogień i jedność przeciwieństw, a logos jako prawo wspólne ludziom. Biografia opiera się na anegdotach Diogenesa Laertiosa, których wiarygodność jest ograniczona.
 
@@ -112,7 +112,7 @@ Lista obejmuje autorów, których pisma należą do historii filozofii, niezale�
 
 - **Lata życia:** ok. 371–ok. 287 p.n.e.
 - **Szkoła / nurt:** Liceum / perypatetyzm
-- **Główne dzieła:** Charaktery zachowane; dzieła botaniczne częściowo
+- **Główne dzieła:** [Charaktery](dodatek-karty/teofrast-charaktery.md); dzieła botaniczne częściowo
 
 **Bio:** Uczeń i następca Arystotelesa na czele Liceum; systematyzował filozofię, logikę i etykę szkoły oraz napisał pierwsze zachowane traktaty botaniczne. Charaktery, zbiór typów ludzkich, są jedynym w pełni zachowanym jego dziełem literackim.
 
@@ -176,7 +176,7 @@ Lista obejmuje autorów, których pisma należą do historii filozofii, niezale�
 
 - **Lata życia:** ok. 204–270 n.e.
 - **Szkoła / nurt:** Neoplatonizm
-- **Główne dzieła:** Enneady — zbiór 54 rozpraw wydany przez Porfiriusza po śmierci autora
+- **Główne dzieła:** [Enneady](dodatek-karty/plotyn-enneady.md) — zbiór 54 rozpraw wydany przez Porfiriusza po śmierci autora
 
 **Bio:** Urodził się w Egipcie, kształcił w szkole Ammoniosa Sakka w Aleksandrii; od 244 n.e. nauczał w Rzymie, a własną szkołę prowadził do śmierci. Porfiriusz, jego uczeń, zredagował pisma mistrza w dziewięć ksiąg (ennead), co jest głównym źródłem o neoplatonizmie.
 
@@ -258,7 +258,7 @@ Lista obejmuje autorów, których pisma należą do historii filozofii, niezale�
 
 - **Lata życia:** 354–430 n.e.
 - **Szkoła / nurt:** Neoplatonizm / teologia chrześcijańska (granica kanonu)
-- **Główne dzieła:** Państwo Boże, Wyznania — dodatek graniczny, bez karty kanonu
+- **Główne dzieła:** Państwo Boże, [Wyznania](dodatek-karty/augustyn-wyznania.md) — dodatek graniczny, bez karty kanonu
 
 **Bio:** Urodził się w Tagaste w Numidii, retor w Kartaginie i Mediolanie, nawrócony pod wpływem neoplatonizmu i Ambrożego; jako biskup Hippony napisał Wyznania i Państwo Boże. Umieszczony na liście jako autor graniczny: żył w cesarstwie zachodnim, lecz jego dzieło należy już do późnego antyku chrześcijańskiego.
 

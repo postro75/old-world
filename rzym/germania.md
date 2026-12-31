@@ -22,9 +22,15 @@ Najważniejsze starożytne źródło etnograficzne o Germanach. Odnaleziony w XV
 ## Wydania i przekłady
 
 Oryginał: De origine et situ Germanorum. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Germania*, Wydawnictwo Armoryka Wydawnictwo i Księgarnia Internetowa "Armoryka", 2009.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Tacitus, the Agricola and Germania](https://archive.org/details/tacitusagricolag00taciiala), wydanie z 1894.
 - **PDF:** [tacitusagricolag00taciiala.pdf](https://archive.org/download/tacitusagricolag00taciiala/tacitusagricolag00taciiala.pdf) (7.8 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **Tacitus, the Agricola and Germania** (1894), 148 stron, plik lokalny `zrodla/pdf/germania.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Tacyt zaczyna od położenia Germanii między Renem, Dunajem i oceanem oraz twierdzenia, że Germanowie są autochtonami, nie mieszaniną ludów.

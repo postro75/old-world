@@ -22,9 +22,15 @@ Najważniejsza zachowana tragedia rzymska i wzór dramatu zemsty dla wczesnonowo
 ## Wydania i przekłady
 
 Oryginał: Medea. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Medea (pol.) Medea*, Wydawnictwo Poznańskie Wydaw. Poznańskie, 2000.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Two tragedies of Seneca, Medea and The daughters of Troy](https://archive.org/details/twotragediesofse00seneuoft), wydanie z 1899.
 - **PDF:** [twotragediesofse00seneuoft.pdf](https://archive.org/download/twotragediesofse00seneuoft/twotragediesofse00seneuoft.pdf) (5.0 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **Two tragedies of Seneca, Medea and The daughters of Troy** (1899), 132 stron, plik lokalny `zrodla/pdf/medea-seneki.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Mamka zwiastuje nadchodzącą zbrodnię Medei; Medea w monologu wzywa Furie i bogów podziemnych przeciw zdrajcy Jazonowi.

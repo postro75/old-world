@@ -13,3 +13,8 @@ Dzieła zaginione, zachowane we fragmentach lub świadomie pominięte w kanonie 
 - **Kallimach z Cyreny** (ok. 310–ok. 240 p.n.e.) — Hymny i epigramy zachowane częściowo; Aitia i inna poezja uczona we fragmentach papirusowych.
 - **Menander — pozostałe komedie** (ok. 342–290 p.n.e.) — Poza Dyskolem prawie wyłącznie fragmenty; w starożytności był najpopularniejszym komediopisarzem po Arystofanesie.
 - **Polibiusz — księgi VI–XL** (ok. 200–ok. 118 p.n.e.) — Zachowane w całości tylko księgi I–V; reszta w wyciągach bizantyjskich (eklogi).
+
+## Karty w tej sekcji
+
+- [Fragmenty Archilocha](../dodatek-karty/archilochos-fragmenty.md)
+- [Hymny Kallimacha](../dodatek-karty/kallimach-hymny.md)

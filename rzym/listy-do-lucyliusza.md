@@ -22,7 +22,7 @@ Najważniejsze zachowane dzieło stoicyzmu łacińskiego i klasyk eseju moralneg
 ## Wydania i przekłady
 
 Oryginał: Epistulae morales ad Lucilium. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Listy moralne do Lucyliusza*, Wydawnictwa Normalizacyjne Alfa-Wero "Alfa-Wero", 1998.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The epistles of Lucius Annæus Seneca [tr.] with large annotations by T. Morell](https://archive.org/details/epistlesluciusa01senegoog), wydanie z 1786.

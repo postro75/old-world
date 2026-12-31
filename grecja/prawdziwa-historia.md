@@ -22,7 +22,6 @@ Najstarszy zachowany tekst protofantastyki podróżniczej i świadomej autoironi
 ## Wydania i przekłady
 
 Oryginał: Ἀληθὴς ἱστορία (Alethes historia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Lucian's true history;](https://archive.org/details/lucianstruehisto00luciiala), wydanie z 1894.

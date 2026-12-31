@@ -22,9 +22,15 @@ Najstarsza zachowana tragedia grecka. Dowód, że teatr może opowiadać o nieda
 ## Wydania i przekłady
 
 Oryginał: Πέρσαι (Persai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Persowie ; Siedmiu przeciw Tebom ; Błagalnice ; Prometeusz w okowach*, Towarzystwo Naukowe Katolickiego Uniwersytetu Lubelskiego Jana Pawła I, 2024.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Persians. Translated from a rev. text by C.E.S. Headlam](https://archive.org/details/persianstranslat00aescuoft), wydanie z 1909.
 - **PDF:** [persianstranslat00aescuoft.pdf](https://archive.org/download/persianstranslat00aescuoft/persianstranslat00aescuoft.pdf) (2.7 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **The Persians. Translated from a rev. text by C.E.S. Headlam** (1909), 54 stron, plik lokalny `zrodla/pdf/persowie.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Chór perskich dostojników z królową-matką Atossą oczekuje w Suzie wieści o wyprawie Kserksesa; katastrofa spod Salaminy nadchodzi w relacji gońca.

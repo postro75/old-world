@@ -22,7 +22,7 @@ Najwybitniejszy liryk rzymski republiki i wzorzec liryki osobistej dla Owidiusza
 ## Wydania i przekłady
 
 Oryginał: Carmina. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *[Żyjmy więc, Lesbio, zaklinajmy miłość!] ; [Mówiłaś, Lesbio, nieraz, że Katullus tylko]*, , 2000.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The poems of Caius Valerius Catullus, in English verse: with the Latin text revised, and classical notes. Prefixed are engravings of Catullus, and his friend Cornelius Nepos ..](https://archive.org/details/poemsofcaiusvale01catuiala), wydanie z 1795.

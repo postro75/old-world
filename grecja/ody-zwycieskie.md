@@ -22,7 +22,6 @@ Szczyt greckiej liryki chóralnej i kanon pieśni okolicznościowej. Wzorzec ody
 ## Wydania i przekłady
 
 Oryginał: Ἐπίνικια (Epinikia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Olympian and Pythian odes](https://archive.org/details/olympianpythiano00pinduoft), wydanie z 1885.

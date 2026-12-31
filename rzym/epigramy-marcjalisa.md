@@ -22,7 +22,7 @@ Największy epigramatyk starożytności i główne źródło do życia codzienne
 ## Wydania i przekłady
 
 Oryginał: Epigrammata. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Epigramy z księgi IV*, , 2023.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Martial epigrams](https://archive.org/details/martialepigrams01martiala), wydanie z 1919.

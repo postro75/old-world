@@ -22,9 +22,15 @@ Podstawowy dokument do osoby Sokratesa oraz wzorzec mowy obronnej jako świadect
 ## Wydania i przekłady
 
 Oryginał: Ἀπολογία Σωκράτους (Apologia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Apologia (pol.) Obrona Sokratesa*, Ośrodek Myśli Politycznej Ośrodek Myśli Politycznej : "Księgarnia Akad, 2003.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The trial and death of Socrates : being the Euthyphron, Apology, Crito, and Phaedo of Plato](https://archive.org/details/trialanddeathofs00platiala), wydanie z 1895.
 - **PDF:** [trialanddeathofs00platiala.pdf](https://archive.org/download/trialanddeathofs00platiala/trialanddeathofs00platiala.pdf) (7.8 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **The trial and death of Socrates : being the Euthyphron, Apology, Crito, and Phaedo of Plato** (1895), 316 stron, plik lokalny `zrodla/pdf/obrona-sokratesa.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Sokrates zwraca się do sędziów ateńskich, odrzucając zarzuty oskarżycieli jako grę słów i zapowiadając, że po raz pierwszy przemówi własnym językiem.

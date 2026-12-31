@@ -10,3 +10,12 @@ Dzieła zaginione, zachowane we fragmentach lub świadomie pominięte w kanonie 
 - **Wellejusz Paterkulus** (ok. 19 p.n.e.–po 30 n.e.) — Krótka historia Rzymu od początków po czasy Tyberiusza, zachowana w całości; dzieło kompendiowe, nie monografia analityczna.
 - **Ammianus Marcellinus — Dzieje** (ok. 330–ok. 395 n.e.) — Historia późnego cesarstwa; zachowały się księgi XIV–XXXI (lata 353–378). Najważniejsze źródło łacińskie do IV w., pominięte w kanonie z przyczyn chronologicznych.
 - **Augustyn z Hippony — Państwo Boże** (354–430 n.e.) — Traktat teologiczno-historyczny z okresu po zdobyciu Rzymu w 410 n.e. Autor graniczny: w dodatku zamiast kanonu, zgodnie z założoną cezurą 476 n.e. i chrześcijańskim charakterem dzieła.
+
+## Karty w tej sekcji
+
+- [Roczniki Enniusza](../dodatek-karty/enniusz-roczniki.md)
+- [Satyry Lukiliusza](../dodatek-karty/lukiliusz-satyry.md)
+- [O rolnictwie Warrona](../dodatek-karty/warron-o-rolnictwie.md)
+- [Żywoty wybitnych dowódców Neposa](../dodatek-karty/nepos-zywoty.md)
+- [Tehaida Statiusza](../dodatek-karty/statius-tebaida.md)
+- [Dzieje Ammianusa](../dodatek-karty/ammianus-dzieje.md)

@@ -22,7 +22,7 @@ Najsłynniejsze zachowane świadectwo stoicyzmu praktycznego władcy i klasyk li
 ## Wydania i przekłady
 
 Oryginał: Τὰ εἰς ἑαυτόν (Ta eis heauton). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Ta eis eauton (pol.) Rozmyślania*, Wydawnictwo Marek Derewiecki "Antyk", 2001.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The meditations of Marcus Aurelius](https://archive.org/details/meditationsofmar00marc), wydanie z 1887.

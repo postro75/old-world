@@ -22,7 +22,7 @@ Najważniejszy zbiór listów literackich Rzymu cesarskiego i kluczowe źródło
 ## Wydania i przekłady
 
 Oryginał: Epistulae. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Listy : (wybór)*, , 2025.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Letters. With an English translation by William Melmoth, rev. by W.M.L. Hutchinson](https://archive.org/details/letterswithengli02plinuoft), wydanie z 1915.

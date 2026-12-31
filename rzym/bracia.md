@@ -21,9 +21,7 @@ Najbardziej „literacka” komedia rzymska i klasyczny spór o style wychowania
 
 ## Wydania i przekłady
 
-Oryginał: Adelphoe. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
-## Źródła online
+Oryginał: Adelphoe. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Andria and Adelphoe of Terence. With notes](https://archive.org/details/andriaadelphoeof00tererich), wydanie z 1880.
 - **PDF:** [andriaadelphoeof00tererich.pdf](https://archive.org/download/andriaadelphoeof00tererich/andriaadelphoeof00tererich.pdf) (10.7 MB).

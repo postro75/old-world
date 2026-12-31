@@ -22,7 +22,7 @@ Najsłynniejszy traktat o miłości w tradycji europejskiej. Wprowadził do kult
 ## Wydania i przekłady
 
 Oryginał: Συμπόσιον (Symposion). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Symposion (pol.) Uczta ; Polityk ; Sofista ; Eutyfron*, Wydawnictwo Naukowe PWN Wydawnictwo Naukowe PWN : we współpr. z Agorą, 2010.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Symposium of Plato](https://archive.org/details/cu31924073426151), wydanie z 1909.

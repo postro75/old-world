@@ -22,9 +22,15 @@ Arcydzieło komedii politycznej i literackiej. Najlepsze zachowane świadectwo k
 ## Wydania i przekłady
 
 Oryginał: Βάτραχοι (Batrachoi). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Żaby = Vátrachoi*, Biblioteka Śląska (Katowice) Biblioteka Śląska w Katowicach, 2023.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The frogs of Aristophanes](https://archive.org/details/frogs00ofaristophaarisrich), wydanie z 1912.
 - **PDF:** [frogs00ofaristophaarisrich.pdf](https://archive.org/download/frogs00ofaristophaarisrich/frogs00ofaristophaarisrich.pdf) (6.1 MB).
 - **Teksty oryginalne greckie/łacińskie:** [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/).
+
+## Z pobranego wydania
+
+Pobrane wydanie z domeny publicznej (archive.org): **The frogs of Aristophanes** (1912), 150 stron, plik lokalny `zrodla/pdf/zaby.pdf` (poza gitem — patrz .gitignore).
+
+**Otwarcie dzieła (parafraza):** Dionizos w lwiej skórze Heraklesa rozmawia z bratem o wyprawie do Hadesu po zmarłego tragika, który ma ocalić Ateny.

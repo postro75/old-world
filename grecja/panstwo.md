@@ -22,7 +22,7 @@ Najwpływowszy tekst filozofii politycznej Zachodu. Wprowadził do tradycji aleg
 ## Wydania i przekłady
 
 Oryginał: Πολιτεία (Politeia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Politeia (pol.) Państwo*, De Agostini Polska De Agostini : we współpr. z Ediciones Altaya Polska, 2003.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Republic of Plato](https://archive.org/details/a604578400platuoft), wydanie z 1888.

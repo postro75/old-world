@@ -22,7 +22,7 @@ Archetyp konfliktu jednostki z państwem i sumienia z władzą. Jeden z najczę�
 ## Wydania i przekłady
 
 Oryginał: Ἀντιγόνη (Antigone). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Antigone (pol.) Antygona*, Ossolineum Zakład Narodowy Imienia Ossolińskich - Wydawnictwo, 1995.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Antigone](https://archive.org/details/antigone00sophiala), wydanie z 1888.

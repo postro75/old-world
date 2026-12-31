@@ -22,7 +22,7 @@ Arcydzieło poezji dydaktycznej i klasyka łaciny. Wpłynęło na tradycję poem
 ## Wydania i przekłady
 
 Oryginał: Georgica. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Bucolica (pol. ; Bukoliki i Georgiki : wybór*, Zakład Narodowy im. Ossolińskich. De Agostini Polska Zakład Narodowy i, 2006.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The works of P. Virgilius Maro : including the Aeneid, Bucolics and Georgics : with the original text reduced to the natural order of construction and interlinear translation](https://archive.org/details/worksofpvirgiliu00virguoft), wydanie z 1882.

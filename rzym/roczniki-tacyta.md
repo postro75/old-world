@@ -22,7 +22,7 @@ Najwybitniejszy historyk łaciński i klasyk analizy tyranii. Główne źródło
 ## Wydania i przekłady
 
 Oryginał: Annales. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Annales (pol.) Roczniki*, Wydawnictwo Vis-à-vis Etiuda Vis-à-vis Etiuda, 2021.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The annals and history of Tacitus. A new and literal English version](https://archive.org/details/annalshistoryoft00taciiala), wydanie z 1839.

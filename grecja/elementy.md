@@ -22,7 +22,7 @@ Najdłużej używany podręcznik w historii kultury; elementarz geometrii do XIX
 ## Wydania i przekłady
 
 Oryginał: Στοιχεῖα (Stoicheia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Elementy Euklidesa = STOICHEÍA*, Marcin Poholski, 2026.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The first six books of the Elements of Euclid, in which coloured diagrams and symbols are used instead of letters ..](https://archive.org/details/firstsixbooksofe00eucl), wydanie z 1847.

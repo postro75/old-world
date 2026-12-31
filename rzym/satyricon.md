@@ -22,7 +22,7 @@ Najstarsza zachowana powieść łacińska i jedyny większy zachowany fragment s
 ## Wydania i przekłady
 
 Oryginał: Satyricon. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Trymalchion uwspółcześniony ("Satyricon" 67; 74. 6-17; 77-78)*, , 2019.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Satyricon. Translated by J.M. Mitchell](https://archive.org/details/satyricontransla00petruoft), wydanie z 1923.

@@ -22,7 +22,7 @@ Twórca gatunku bukolicznego, przejętego przez Wergiliusza i całą poezję pas
 ## Wydania i przekłady
 
 Oryginał: Εἰδύλλια (Eidyllia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Sielanki*, Państwowy Instytut Wydawniczy Państ. Instytut Wydawniczy, 1981.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The idylls of Theocritus](https://archive.org/details/idyllsoftheocrit00theouoft), wydanie z 1919.

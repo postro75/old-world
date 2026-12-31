@@ -22,7 +22,6 @@ Klasyk łacińskiej poezji erotycznej i źródło toposów miłosnych dla litera
 ## Wydania i przekłady
 
 Oryginał: Ars amatoria. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Ovid; the Art of love, and other poems](https://archive.org/details/ovidartofloveoth0000unse), wydanie z 1929.

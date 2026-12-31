@@ -22,7 +22,7 @@ Po ponownym udostępnieniu kulturze łacińskiej w XIII w. ukształtowała śred
 ## Wydania i przekłady
 
 Oryginał: Πολιτικά (Politika). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Politica (pol.) Polityka*, Zakład Narodowy im. Ossolińskich. De Agostini Polska Zakład Narodowy i, 2005.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Aristotle's Politics](https://archive.org/details/aristotlespoliti00arisuoft), wydanie z 1905.

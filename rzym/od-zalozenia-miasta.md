@@ -22,7 +22,7 @@ Główne zachowane źródło do dziejów republiki rzymskiej i wzorzec narracji 
 ## Wydania i przekłady
 
 Oryginał: Ab urbe condita. Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Dzieje Rzymu od założenia miasta. Ks. 41-45*, Wydawnictwo Ossolineum Zakład Narodowy im. Ossolińskich, 1982.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Livy's History of Rome](https://archive.org/details/cu31924028290066), wydanie z 1892.

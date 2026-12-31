@@ -22,7 +22,7 @@ Najważniejsze zachowane dzieło biografistyki antycznej i główne źródło do
 ## Wydania i przekłady
 
 Oryginał: Βίοι παράλληλοι (Bioi paralleloi). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Vioi parallīloi (pol. ; Żywoty sławnych mężów : (z żywotów równoległych). T. 3*, Zakład Narodowy im. Ossolińskich. De Agostini Polska Zakład Narodowy i, 2006.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Plutarch's Lives](https://archive.org/details/plutarchslives01plut2), wydanie z 1914.

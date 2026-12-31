@@ -22,7 +22,6 @@ Najważniejszy zachowany traktat biologiczny starożytności i początek zoologi
 ## Wydania i przekłady
 
 Oryginał: Περὶ τὰ ζῷα ἱστορίαι (Historia animalium). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [Aristotle's History of animals. In ten books](https://archive.org/details/aristotleshistor00arisrich), wydanie z 1878.

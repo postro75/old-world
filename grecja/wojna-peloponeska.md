@@ -22,7 +22,7 @@ Wzorzec historii analitycznej i krytycznej: pierwsza próba wyjaśniania polityk
 ## Wydania i przekłady
 
 Oryginał: Ξυγγραφὴ περὶ τοῦ πολέμου (Thukydidou historia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Wojna Peloponeska : Księga 2, 105-107 "Mowa pogrzebowa Peryklesa*, , 2011.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [History of the Peloponnesian war](https://archive.org/details/historyofpelopon04thucuoft), wydanie z 1920.

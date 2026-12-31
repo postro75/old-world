@@ -22,7 +22,7 @@ Jedyny zachowany kompletny cykl tragiczny starożytnej Grecji i pomnik narodzin 
 ## Wydania i przekłady
 
 Oryginał: Ὀρέστεια (Oresteia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Oresteia (pol.) Oresteja*, Towarzystwo Naukowe Katolickiego Uniwersytetu Lubelskiego Jana Pawła I, 2016.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The Oresteia of Aeschylus](https://archive.org/details/oresteiaofaeschy00aesciala), wydanie z 1900.

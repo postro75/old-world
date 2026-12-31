@@ -22,7 +22,7 @@ Fundament medycyny zachodniej. Wprowadził obserwację kliniczną, rokowanie i e
 ## Wydania i przekłady
 
 Oryginał: Ἱπποκράτεια (Hippokrateia). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
-
+Przykładowe polskie wydanie (katalog Biblioteki Narodowej): *Hippokratesa Aforyzmy i Rokowania (Aforismoi kai Prognostikon) oraz Przysięga (Orkos) wykonywana przez lekarzy-kapłanów *, [Wydawnictwo 69] : [Agencja Wydawnicza "Cinderella Books"], 1995.
 ## Źródła online
 
 - **Wydanie (archive.org, domena publiczna):** [The genuine works of Hippocrates ; translated from the Greek with a preliminary discourse and annotations](https://archive.org/details/genuineworksofhi00tran), wydanie z 1886.
