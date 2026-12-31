@@ -1,0 +1,24 @@
+# Anabaza
+
+- **Autor:** Ksenofont (ok. 430–ok. 354 p.n.e.)
+- **Data powstania:** ok. 370 p.n.e.
+- **Gatunek:** Historiografia / pamiętnik wojenny
+- **Kultura:** Grecja
+- **Tytuł oryginalny:** Ἀνάβασις (Anabasis)
+- **Zachowanie tekstu:** Zachowana w całości
+
+## Treść
+
+Opowieść o wyprawie Dziesięciu Tysięcy greckich najemników Cyrusza Młodszego przeciw Artakserksesowi II, odwrocie po bitwie pod Kunaksą i drodze do domu przez Azję Mniejszą i Trację. Ksenofont dowodził częścią armii po śmierci jej dowódców.
+
+## Kontekst historyczny
+
+Powstała po powrocie autora do Grecji, w środowisku zwolenników spartańskiego porządku. Jest zarazem apologią autora i podręcznikiem dowodzenia w warunkach chaosu.
+
+## Dlaczego ważne
+
+Najlepszy zachowany starożytny pamiętnik wojenny i klasyk literatury o odwrocie. Wzorzec narracji pierwszoosobowej w historiografii oraz źródło do wojskowości i geografii Azji.
+
+## Wydania i przekłady
+
+Oryginał: Ἀνάβασις (Anabasis). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.

@@ -1,0 +1,24 @@
+# Persowie
+
+- **Autor:** Ajschylos (ok. 525–456 p.n.e.)
+- **Data powstania:** 472 p.n.e.
+- **Gatunek:** Tragedia
+- **Kultura:** Grecja
+- **Tytuł oryginalny:** Πέρσαι (Persai)
+- **Zachowanie tekstu:** Zachowana w całości
+
+## Treść
+
+Akcja w Suzie po klęsce Persów pod Salaminą: Królowa-matka, chór perskich dostojników i przywołany duch Dariusza opłakują katastrofę wyprawy Kserksesa. Jedyna zachowana tragedia grecka o wydarzeniach współczesnych i o cudzym, niegreckim punkcie widzenia.
+
+## Kontekst historyczny
+
+Wystawiona osiem lat po bitwie, w której sam autor prawdopodobnie walczył. Trylogia, w której Persowie byli jedną częścią, zdobyła pierwszą nagrodę na Dionizjach w 472 p.n.e.
+
+## Dlaczego ważne
+
+Najstarsza zachowana tragedia grecka. Dowód, że teatr może opowiadać o niedawnym zwycięstwie z perspektywy pokonanych; ważny dokument pamięci o wojnach grecko-perskich.
+
+## Wydania i przekłady
+
+Oryginał: Πέρσαι (Persai). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.

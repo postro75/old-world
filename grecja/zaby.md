@@ -1,0 +1,24 @@
+# Żaby
+
+- **Autor:** Arystofanes (ok. 446–386 p.n.e.)
+- **Data powstania:** 405 p.n.e.
+- **Gatunek:** Komedia staroattyska
+- **Kultura:** Grecja
+- **Tytuł oryginalny:** Βάτραχοι (Batrachoi)
+- **Zachowanie tekstu:** Zachowana w całości
+
+## Treść
+
+Dionizos, przebrany za Heraklesa, schodzi do Hadesu, by sprowadzić zmarłego tragika, który ożywi Ateny. Po konkursie między Ajschylosem i Eurypidesem przywozi Ajschylosa; w drodze przez podziemie wołają żaby i przewoźnik Charon.
+
+## Kontekst historyczny
+
+Wystawiona w ostatnim roku wojny peloponeskiej, gdy Ateny liczyły ostatnie siły. Konkurs poetów jest zarazem sporem o to, jaką rolę poezja ma odegrać w kryzysie polis.
+
+## Dlaczego ważne
+
+Arcydzieło komedii politycznej i literackiej. Najlepsze zachowane świadectwo krytyki literackiej w starożytności oraz satyry na kryzys państwa w czasie wojny.
+
+## Wydania i przekłady
+
+Oryginał: Βάτραχοι (Batrachoi). Tekst antyczny jest własnością domeny publicznej; współczesne przekłady mają swoich wydawców i tłumaczy, dlatego przed cytowaniem należy ustalić konkretne wydanie polskiego przekładu i jego autora. Niniejsza karta celowo nie przypisuje przekładów poszczególnym tłumaczom bez weryfikacji wydaniowej.
