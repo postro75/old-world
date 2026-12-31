@@ -1,0 +1,8 @@
+{
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "ASTRO_BASE": "/"
+  }
+}

@@ -11,9 +11,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^7.5.5"
-  },
-  "devDependencies": {
+    "astro": "^7.5.5",
     "pagefind": "^1.6.0"
   }
 }
